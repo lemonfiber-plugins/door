@@ -1,5 +1,5 @@
 {
-  "recorded_from": "ghcr.io/lemonfiber/door@sha256:4ff6d9b0f1bcceeb28f8b8d5436b4a3f70949b3cf33a0ede2670ed447534601b",
+  "recorded_from": "ghcr.io/lemonfiber/door@sha256:48910b0df159834226052e24f3b912269d0a70f3231d7dbf0f28b8a8cd2ccf9e",
   "note": "The case's envelope applied: the door checks it, keeps it under /state and answers that it holds it.",
   "request": {"method": "POST", "path": "/lemonfiber/stream.guard/v1/guard", "accept": "application/json"},
   "response": {
