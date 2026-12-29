@@ -1,5 +1,5 @@
 {
-  "recorded_from": "ghcr.io/lemonfiber/door@sha256:48910b0df159834226052e24f3b912269d0a70f3231d7dbf0f28b8a8cd2ccf9e",
+  "recorded_from": "ghcr.io/lemonfiber/door@sha256:475a09faa4b735628dc4fff691ea7d3e9e12dd22313f6cb818cf894999fb0a0c",
   "note": "Run as the image's own program, the door names the release it was built as: lemonfiber-door at the plugin's version.",
   "run": {
     "args": ["version"]

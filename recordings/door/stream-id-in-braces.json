@@ -1,5 +1,5 @@
 {
-  "recorded_from": "ghcr.io/lemonfiber/door@sha256:48910b0df159834226052e24f3b912269d0a70f3231d7dbf0f28b8a8cd2ccf9e",
+  "recorded_from": "ghcr.io/lemonfiber/door@sha256:475a09faa4b735628dc4fff691ea7d3e9e12dd22313f6cb818cf894999fb0a0c",
   "note": "A stream asked for with an id in braces, presenting nothing. Jellyfin also reads braces as an id, and the door cannot ask Jellyfin about one, so the door refuses it itself, without asking anything behind it. The refusal is the pass.",
   "request": {"method": "GET", "path": "/Videos/%7Bdeadbeef-0000-0000-0000-000000000000%7D/stream?static=true"},
   "response": {"status": 403}
