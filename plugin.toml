@@ -14,8 +14,8 @@ forms       = ["library", "full"]
 id          = "door"
 name        = "Door"
 image       = "ghcr.io/lemonfiber/door"
-digest      = "sha256:4ff6d9b0f1bcceeb28f8b8d5436b4a3f70949b3cf33a0ede2670ed447534601b"
-tag         = "main-3822baa0923a"
+digest      = "sha256:48910b0df159834226052e24f3b912269d0a70f3231d7dbf0f28b8a8cd2ccf9e"
+tag         = "main-789ab3bb1e33"
 port        = 8096
 bind        = "lan"
 health      = { kind = "tcp", timeout_s = 30 }
